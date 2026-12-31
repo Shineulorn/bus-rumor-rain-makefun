@@ -1,6 +1,6 @@
 """Bus excuse — one-sentence entry for make.fun."""
 
-# A cord question distracted the bus; the rider became a rumor in the rain.
+# The ding-versus-stop debate cost the rider their bus.
 ENTRY = (
     "I was distracted by a passenger asking whether the cord makes the bus "
     "stop or just makes a pleasant ding, and by the time I looked up you "
